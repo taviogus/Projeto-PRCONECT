@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Righteous&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.whatsapp-float{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    font-size: 28px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+.whatsapp-float:hover{
+    transform: scale(1.1);
+}
+
+body {
+    font-size: 100%;
+    background: linear-gradient(to right, #110235, #370461);
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+section{
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 0.8s;
+}
+
+section.mostrar{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.cabecalho{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+.cabecalho-logo{
+    width: 120px;
+    height: auto;
+    border-radius: 70%;
+}
+
+
+.cabecalho-menu{
+    display: flex;
+    gap: 42px;
+}
+
+.cabecalho-menu-item{
+    font-family: 'Righteous', cursive;
+    color: #E9E9E9;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.cabecalho-menu-item:hover{
+    color: #050505;
+}
+
+.conteudo {
+    margin-bottom: 48px;
+    border-top: 0.4px solid #E9E9E9;
+}
+
+.conteudo-principal{
+    width: 100%;
+}
+
+.conteudo-principal{
+    width: 100%;
+}
+
+.scroll-imagens{
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+}
+
+.scroll-imagens::-webkit-scrollbar{
+    height: 8px;
+}
+
+.scroll-imagens::-webkit-scrollbar-thumb{
+    background: #999;
+    border-radius: 10px;
+}
+
+.conteudo-principal-img{
+    width: 100vw;
+    height: 1000px;
+    object-fit: cover;
+    flex-shrink: 0;
+    scroll-snap-align: start;
+}
+
+.segmentos{
+    background-color: #0b2f4a;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.segmentos-titulo{
+    color: white;
+    font-size: 34px;
+    margin-bottom: 50px;
+    font-family: 'Righteous', cursive;
+}
+
+.segmentos-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    gap: 40px;
+}
+
+.segmento-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 140px;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+
+.icone{
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.sobre-sinalizacao{
+    padding: 60px 120px;
+    text-align: center;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+
+.sobre-sinalizacao h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.sobre-sinalizacao p{
+    margin-bottom: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.rodape{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 24px;
+    border-top: 0.4px solid #E9E9E9;
+}
+
+.rodape-direitos{
+    color: #E9E9E9;
+    font-size: 14px;
+}
+
+@media (max-width:768px){
+
+.cabecalho{
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cabecalho-menu{
+    display: flex;
+    gap: 15px;
+}
+
+.segmentos-container{
+    grid-template-columns: repeat(2,1fr);
+}
+
+.conteudo-principal-img{
+    height: 60vh;
+}
+
+}
+
